@@ -1,0 +1,47 @@
+# ── External engines (too large, install separately) ──
+external/
+MOSS-TTS-Nano/
+MOSS-TTS-Nano-src/
+moss_audio_tokenizer/
+runtime/
+
+# ── User data ──
+models/
+output/
+data/
+settings.json
+
+# ── Python ──
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ── Virtualenv ──
+venv/
+.venv/
+env/
+
+# ── IDE ──
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ── Testing ──
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ── OS ──
+Thumbs.db
+.DS_Store
+
+# ── Build artifacts (not committed) ──
+*.spec.bak
+*.nsi.bak
+build_output/
+installer_output/

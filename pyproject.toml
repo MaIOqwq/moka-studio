@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "moka-studio"
+version = "1.0.0"
+description = "AI Voice Workstation — TTS, voice conversion, zero-shot cloning, realtime VC"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Moka Studio Team" },
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Win32 (MS Windows)",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+]
+
+dependencies = [
+    "PySide6>=6.5",
+    "numpy>=1.24",
+    "soundfile>=0.12",
+    "torch>=2.0",
+    "torchaudio>=2.0",
+    "transformers>=4.40",
+    "edge-tts>=6.0",
+    "librosa>=0.10",
+    "faiss-cpu>=1.7",
+    "onnxruntime>=1.18",
+    "pydub>=0.25",
+    "keyring>=24",
+    "httpx>=0.27",
+    "sentencepiece>=0.1.99",
+]
+
+[project.urls]
+Homepage = "https://github.com/moka-studio/moka-studio"
+Repository = "https://github.com/moka-studio/moka-studio"
+Issues = "https://github.com/moka-studio/moka-studio/issues"
+
+[tool.setuptools]
+packages = { find = { where = ["src"] } }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
